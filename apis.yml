@@ -1,0 +1,27 @@
+aid: motionuikit-io
+name: MotionUIKit
+description: 'MotionUIKit is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/motionuikit-io/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-13'
+modified: '2026-12-13'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://motionuikit.io
+x-submission-notes: 'Kin 12-13: LIST. React animation component library; CLI and a local MCP server (via
+  the CLI). No hosted web API -- profile the CLI/MCP surface honestly, do not invent a REST API.'
+x-submission-probe: '12-13: site + CLI docs live; MCP server runs locally via CLI; no web API (/api, /openapi.json
+  404)'
